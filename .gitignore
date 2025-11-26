@@ -1,0 +1,16 @@
+# Python compilation archives
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Virtual Environments (if you use them later)
+venv/
+env/
+.env

@@ -1,0 +1,220 @@
+[
+    {
+        "name": "Heat",
+        "year": 1995,
+        "genre": "Crime, Drama, Action",
+        "actors": ["Al Pacino", "Robert De Niro", "Val Kilmer"],
+        "directors": ["Michael Mann"]
+    },
+    {
+        "name": "Heat",
+        "year": 2003,
+        "genre": "Crime, Drama, Action",
+        "actors": ["Al Pacino", "Robert De Niro", "Val Kilmer"],
+        "directors": ["David O. Russell"]
+    },
+    {
+        "name": "Silver Linings Playbook",
+        "year": 2012,
+        "genre": "Comedy, Drama, Romance",
+        "actors": ["Bradley Cooper", "Jennifer Lawrence", "Robert De Niro"],
+        "directors": ["David O. Russell"]
+    },
+    {
+        "name": "The Departed",
+        "year": 2006,
+        "genre": "Crime, Drama, Thriller",
+        "actors": [
+        "Leonardo DiCaprio",
+        "Matt Damon",
+        "Jack Nicholson",
+        "Mark Wahlberg"
+        ],
+        "directors": ["Martin Scorsese"]
+    },
+    {
+        "name": "Ocean's Eleven",
+        "year": 2001,
+        "genre": "Crime, Drama, Thriller",
+        "actors": ["George Clooney", "Brad Pitt", "Matt Damon", "Julia Roberts"],
+        "directors": ["Steven Soderbergh"]
+    },
+    {
+        "name": "The Avengers",
+        "year": 2012,
+        "genre": "Action, Adventure, Sci-Fi",
+        "actors": [
+            "Robert Downey Jr.",
+            "Chris Evans",
+            "Scarlett Johansson",
+            "Mark Ruffalo"
+        ],
+        "directors": ["Joss Whedon"]
+    },
+    {
+        "name": "No Country for Old Men",
+        "year": 2007,
+        "genre": "Crime, Drama, Thriller",
+        "actors": ["Josh Brolin", "Javier Bardem", "Tommy Lee Jones"],
+        "directors": ["Joel Coen", "Ethan Coen"]
+    },
+    {
+        "name": "The Social Network",
+        "year": 2010,
+        "genre": "Biography, Drama",
+        "actors": ["Jesse Eisenberg", "Andrew Garfield", "Justin Timberlake"],
+        "directors": ["David Fincher"]
+    },
+    {
+        "name": "The Great Gatsby",
+        "year": 2013,
+        "genre": "Drama, Romance",
+        "actors": ["Leonardo DiCaprio", "Tobey Maguire", "Carey Mulligan"],
+        "directors": ["Baz Luhrmann"]
+    },
+    {
+        "name": "American Hustle",
+        "year": 2013,
+        "genre": "Crime, Drama",
+        "actors": [
+            "Christian Bale",
+            "Bradley Cooper",
+            "Amy Adams",
+            "Jennifer Lawrence"
+        ],
+        "directors": ["David O. Russell"]
+    },
+    {
+        "name": "The Wolf of Wall Street",
+        "year": 2013,
+        "genre": "Biography, Comedy, Crime",
+        "actors": ["Leonardo DiCaprio", "Jonah Hill", "Margot Robbie"],
+        "directors": ["Martin Scorsese"]
+    },
+    {
+        "name": "Inception",
+        "year": 2010,
+        "genre": "Action, Adventure, Sci-Fi",
+        "actors": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Ellen Page"],
+        "directors": ["Christopher Nolan"]
+    },
+    {
+        "name": "The Dark Knight",
+        "year": 2008,
+        "genre": "Action, Crime, Drama",
+        "actors": ["Christian Bale", "Heath Ledger", "Aaron Eckhart"],
+        "directors": ["Christopher Nolan"]
+    },
+    {
+        "name": "Pulp Fiction",
+        "year": 1994,
+        "genre": "Crime, Drama",
+        "actors": ["John Travolta", "Uma Thurman", "Samuel L. Jackson"],
+        "directors": ["Quentin Tarantino"]
+    },
+    {
+        "name": "Fight Club",
+        "year": 1999,
+        "genre": "Drama",
+        "actors": ["Brad Pitt", "Edward Norton", "Helena Bonham Carter"],
+        "directors": ["David Fincher"]
+    },
+    {
+        "name": "The Shawshank Redemption",
+        "year": 1994,
+        "genre": "Drama",
+        "actors": ["Tim Robbins", "Morgan Freeman", "Bob Gunton"],
+        "directors": ["Frank Darabont"]
+    },
+    {
+        "name": "The Godfather",
+        "year": 1972,
+        "genre": "Crime, Drama",
+        "actors": ["Marlon Brando", "Al Pacino", "James Caan"],
+        "directors": ["Francis Ford Coppola"]
+    },
+    {
+        "name": "Forrest Gump",
+        "year": 1994,
+        "genre": "Drama, Romance",
+        "actors": ["Tom Hanks", "Robin Wright", "Gary Sinise"],
+        "directors": ["Robert Zemeckis"]
+    },
+    {
+        "name": "Goodfellas",
+        "year": 1990,
+        "genre": "Biography, Crime, Drama",
+        "actors": ["Robert De Niro", "Ray Liotta", "Joe Pesci"],
+        "directors": ["Martin Scorsese"]
+    },
+    {
+        "name": "The Matrix",
+        "year": 1999,
+        "genre": "Action, Sci-Fi",
+        "actors": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss"],
+        "directors": ["Lana Wachowski", "Lilly Wachowski"]
+    },
+    {
+        "name": "Inglourious Basterds",
+        "year": 2009,
+        "genre": "Adventure, Drama, War",
+        "actors": ["Brad Pitt", "Diane Kruger", "Eli Roth"],
+        "directors": ["Quentin Tarantino"]
+    },
+    {
+        "name": "The Lord of the Rings: The Return of the King",
+        "year": 2003,
+        "genre": "Action, Adventure, Drama",
+        "actors": ["Elijah Wood", "Viggo Mortensen", "Ian McKellen"],
+        "directors": ["Peter Jackson"]
+    },
+        {
+        "name": "Gladiator",
+        "year": 2000,
+        "genre": "Action, Adventure, Drama",
+        "actors": ["Russell Crowe", "Joaquin Phoenix", "Connie Nielsen"],
+        "directors": ["Ridley Scott"]
+    },
+    {
+        "name": "Interstellar",
+        "year": 2014,
+        "genre": "Adventure, Drama, Sci-Fi",
+        "actors": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain"],
+        "directors": ["Christopher Nolan"]
+    },
+    {
+        "name": "The Prestige",
+        "year": 2006,
+        "genre": "Drama, Mystery, Sci-Fi",
+        "actors": ["Christian Bale", "Hugh Jackman", "Scarlett Johansson"],
+        "directors": ["Christopher Nolan"]
+    },
+    {
+        "name": "The Revenant",
+        "year": 2015,
+        "genre": "Action, Adventure, Drama",
+        "actors": ["Leonardo DiCaprio", "Tom Hardy", "Will Poulter"],
+        "directors": ["Alejandro González Iñárritu"]
+    },
+    {
+        "name": "Schindler's List",
+        "year": 1993,
+        "genre": "Biography, Drama, History",
+        "actors": ["Liam Neeson", "Ralph Fiennes", "Ben Kingsley"],
+        "directors": ["Steven Spielberg"]
+    },
+    {
+        "name": "The Dark Knight Rises",
+        "year": 2012,
+        "genre": "Action, Thriller",
+        "actors": ["Christian Bale", "Tom Hardy", "Anne Hathaway"],
+        "directors": ["Christopher Nolan"]
+    },
+    {
+        "name": "The Silence of the Lambs",
+        "year": 1991,
+        "genre": "Crime, Drama, Thriller",
+        "actors": ["Jodie Foster", "Anthony Hopkins", "Lawrence A. Bonney"],
+        "directors": ["Jonathan Demme"]
+    }
+]
